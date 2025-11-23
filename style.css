@@ -1,0 +1,346 @@
+*{box-sizing:border-box;margin:0;padding:0}
+
+ body{
+    font-family: 'Bebas Neue',sans-serif;
+    text-align:center;
+    background: linear-gradient(135deg, #c5aef9, #fbc2eb); 
+    background: #cb99c9;
+    color:#333;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+} 
+    
+.active{display:block}
+.title{position: relative; bottom: 200px;}
+
+#loginPage .lg
+{
+    border-radius: 20px;
+    padding: 4px;
+    width: 400px;
+    height: 450px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(13, 13, 23, 0.37);
+    position: relative;
+    top: 1px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin: 20px;
+    background-image: url(game.jpg);
+    background-position: center;
+    background-attachment: fixed;
+        
+        
+ }
+
+ #loginPage h1 {
+        color: #62396d;
+        font-size: 40px;
+        font-weight: bold;
+        margin-bottom: 40px;
+/* -webkit-backdrop-filter: blur(10px);           specifically for safari browser */
+        padding:15px; 
+        border-radius:12px; 
+        margin-top:15px; 
+        width: 370px; /* Fixed width */
+        min-width: 260px; /* Ensure it doesn't get smaller */
+        text-align:left; 
+        backdrop-filter: blur(8px);
+        position: relative;
+        bottom: 2px;
+}
+#loginPage input {
+        padding: 10px;
+        border-radius: 20px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 10px;
+        top: 0px;
+        width: auto;
+        max-width: 300px;
+        position: relative;
+        left: 45px;
+    }
+#loginBtn {
+        background:linear-gradient(135deg,#9e6999,#7f4f82);
+        width:auto;
+        max-width: 170px;
+        position: relative;
+        left: 100px;
+}
+/* ===== Loading Page ===== */
+#loadingPage {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+#loadingPage.active {
+  display: flex;
+  opacity: 1;
+}
+
+.welcome-box {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 50px 80px;
+  box-shadow: 0 8px 32px rgba(13, 13, 23, 0.37);
+  font-family: 'Lucida Handwriting';
+}
+
+#welcomeText {
+  font-size: 45px;
+  color: #62396d;
+  margin-bottom: 30px;
+  
+}
+
+.loading-bar {
+  width: 550px;
+  height: 10px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  overflow: hidden;
+
+}
+
+.loading-fill {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(135deg, #9e6999, #7f4f82);
+  border-radius: 10px;
+  animation: loadAnimation 3s linear forwards;
+}
+
+@keyframes loadAnimation {
+  0% { width: 0; }
+  100% { width: 100%; }
+}
+
+.title{
+    position: relative;
+    bottom:10px;
+}
+
+#greet{
+    position: relative;
+    bottom: 45px;
+    font-size: 30px;
+    font-family: 'Lucida Handwriting';
+    font-weight: 100%;
+    color: #62396d;
+}
+
+/* grids */
+.grids{
+    
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: nowrap;
+    gap: 100px;
+}
+.grids div:hover{transform:scale(1.05);
+    box-shadow:6px 6px 20px rgb(241, 208, 241);}
+.grids div:active{transform:scale(0.5);
+    border-radius: 5px black solid;}
+.select h3{
+    font-size: 20px;
+    position: relative;
+    bottom: 45px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 300px;
+    color: #6c5173;
+} 
+img{height:200px;
+    width:200px;
+    border-radius: 10px;
+    }
+
+.grids div{
+    height: 200px;
+    width: 200px;
+    box-shadow:5px 5px 10px 12px #a57eae ;
+    display: inline-block;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#homePage{ background: #cb99c9;height:50%;}
+#homePage .title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; /* space between 2048 and Tile Merge */
+    border-radius: 20px;
+    width: 500px;
+    height: 160px;
+    text-align: center;
+    /* backdrop-filter: blur(10px); */
+    /* -webkit-backdrop-filter: blur(10px); */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(13, 13, 23, 0.37);
+    position: relative;
+    bottom: 100px;
+    }
+
+/* Big 2048 text */
+#homePage .main {
+    font-size: 120px;
+    font-weight: bold;
+    color: #62396d;
+    line-height: 2;
+    
+}
+
+/* TILE / MERGE stacked */
+#homePage .sub {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #6c5173;
+    font-weight: bold;
+    font-size: 45px;
+    line-height: 1.1;
+    font-family:"palatino Linotype";
+}
+.gamePage{
+    display: none;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    max-height: 400px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    opacity: 0;
+    transform: translateY(30px);/*Moves the element down by 30px initially*/
+    transition: opacity 0.5s ease, transform 0.5s ease;
+
+}
+#gamePage h1{
+    font-weight: bold;
+    font-size: 50px;
+padding: 0px;
+}
+.note{
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);/*This shifts the element half of its width to the left*/
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    opacity: 0.9;
+    font-weight: 500;
+    z-index: 9999;
+}
+
+#startBtn{
+    position: relative;
+    top:60px; 
+    width: 150px;
+    height: 60px;
+    }
+.top-bar1{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    gap: 49px;
+    padding:0px}
+.score-box{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px}
+.top-bar h1
+   {
+  color:brown;text-shadow:1px 1px 6px rgba(0,0,0,0.2);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.score-box h2{font-size:20px;color:#333;font-style:oblique;}
+#board{
+    background-color:#bbada0;
+    border-radius:10px;display:grid;
+    justify-content:center;
+    align-content: center;
+    padding-left:5px;
+    margin:40px auto;
+    box-shadow:7px 7px 12px 15px #a57eae ;
+    
+}
+.tile{
+    width:85px;height:85px;border-radius:10px;background-color:#cdc1b4;
+    font-size:30px;font-weight:bold;color:#776e65;
+    display:flex;justify-content:center;align-items:center;
+    transition:all 0.15s ease;
+ }
+/* Tile colors */
+.x2{ background: #eee4da; color: #776e65; }
+.x4{ background: #ede0c8; color: #776e65; }
+.x8{ background: #f2b179; color: #f9f6f2; }
+.x16{ background: #f59563; color: #f9f6f2; }
+.x32{ background: #f67c5f; color: #f9f6f2; }
+.x64{ background: #f65e3b; color: #f9f6f2; }
+.x128{ background: #edcf72; color: #f9f6f2; font-size: 35px; }
+.x256{ background: #edcc61; color: #f9f6f2; font-size: 35px; }
+.x512{ background: #edc850; color: #f9f6f2; font-size: 35px; }
+.x1024{ background: #edc53f; color: #f9f6f2; font-size: 30px; }
+.x2048{ background: #edc22e; color: #f9f6f2; font-size: 30px; }
+.x4096{ background: #fe3d3d; color: #f9f6f2; font-size: 25px; }
+.x8192{ background: #ff2020; color: #f9f6f2; font-size: 25px; }
+
+button{
+    font-size:16px;
+    padding:12px 25px;
+    margin:8px;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s ease;color:#fff;
+    background:linear-gradient(135deg,#9e6999,#7f4f82);
+    border:none;
+    color:#fff;
+    width: 140px; 
+    cursor:pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 5px 15px rgba(220, 108, 220, 0.3);
+}
+button:hover{transform:scale(1.15);
+    box-shadow:0 6px 20px rgb(227, 132, 227);}
+#reset{
+    height: 70px;
+    width: 170px;
+}
+
+#homeBtn , #exitBtn{
+    height: 80px;
+    width: 70px;
+    padding: 2px;
+    border-radius: 20px ;
+    
+    
+}
+
+/* endpage */
+#endPage{background:linear-gradient(left,135deg,#333b93,#393869);}
+#endPage h1{font-size:50px;color: #62396d;margin-bottom:20px}
+#endPage h2{color:#333;font-size:22px;margin-bottom:30px;font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+#playAgainBtn{
+    padding:15px 40px;
+    font-size:22px;
+    border-radius:50px;
+    width: 300px;
+    margin-top:40px;
+}
+

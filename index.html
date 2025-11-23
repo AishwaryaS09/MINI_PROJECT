@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TILE MERGE - 2048</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .page { display:none; flex-direction:column; align-items:center; justify-content:center; height:100vh; }
+    .active { display:flex; }
+    </style>
+</head>
+<body style="margin:0; border:0;">
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="page active">
+    <div class="lg">
+          <h1>TILE MERGE  2048</h1>
+            <input id="playerName" placeholder="Username">
+            <button id="loginBtn">ENTER</button>
+              <div class="small">( Use arrow keys to play. Click Exit to finish & save score ) </div>
+    </div>
+  </div>
+  <!-- Loading Page -->
+  <div id="loadingPage" class="page">
+    <div class="welcome-box">
+      <h1 id="welcomeText">Welcome, User</h1>
+    <div class="loading-bar">
+      <div class="loading-fill"></div>
+    </div>
+    </div>
+  </div>
+
+
+  <!-- HOME PAGE -->
+  <div id="homePage" class="page home glass-card">
+    <div class="title">
+      <div class="main">2048</div>
+      <div class="sub">
+        <div>TILE</div>
+        <div>MERGE</div>
+      </div>
+    </div>
+    
+    <div class="select">
+          <h3>CHOOSE YOUR GRID:</h3>
+            <div class="grids">
+              <div id="four"><img src="four.jpg" alt="4x4"></div>
+              <div id="five"><img src="five.jpg" alt="5x5"></div>
+              <div id="six"><img src="six.jpg" alt="6x6"></div>
+            </div>
+    </div>
+      <div id="note"></div>
+      <button id="startBtn"><i class="fa-solid fa-play"></i> START</button>
+  </div>
+
+  <!-- GAME PAGE -->
+  <div id="gamePage" class="page">
+    <div class="top-bar1">
+      <button id="homeBtn" class="buttons"><i class="fa-solid fa-house"></i></button>
+      <h1>2048</h1>
+      <button id="exitBtn" class="buttons"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+    </div>
+   
+    <div class="top-bar2">
+      <div class="score-box">
+        <h2 style="position: relative; right: 70px;">Best Score:</h2>
+        <h2 style="position: relative; left: 70px;">Score:</h2>
+      </div>
+      <span id="bscore" style="position:relative; right:100px;">0</span>
+      <span id="score" style="position:relative; left:110px;">0</span>
+    </div>
+   
+    <div id="board"></div>
+    <button id="reset" class="buttons"><i class="fas fa-redo"> R E S T A R T</i> </button>
+  </div>
+
+  <!-- END PAGE -->
+  <div id="endPage" class="page">
+    <h1>GAME ENDED <i class="fa-solid fa-skull"></i></h1>
+    <h2>Your Score: <span id="finalScore">0</span></h2>
+    <h3>🏁 Full Leaderboard</h3>
+    <div id="leaderboardFull" class="leaderboard"></div>
+    <br>
+    <button id="playAgainBtn"><i class="fas fa-redo"></i> PLAY AGAIN</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
